@@ -91,7 +91,7 @@ If you find this app useful, you are welcome to donate any amount you wish :)
 
 Paypal  | WeChat
 ------------- | -------------
-[![paypal](https://www.paypalobjects.com/en_GB/SG/i/btn/btn_paynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZR892QL6RC46G) | ![Weixin](Screenshots/cn/weixin_pay/weinxin.png)
+[![paypal](https://www.paypalobjects.com/en_GB/SG/i/btn/btn_paynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZR892QL6RC46G) | ![Weixin](https://github.com/chg-hou/FloatingCpuControl/raw/master/Screenshots/cn/weixin_pay/weinxin.png)
 
 
 
@@ -165,4 +165,4 @@ The source code for this app is licensed under the MIT license, which you can fi
 
 Paypal  | 微信
 ------------- | -------------
-[![paypal](https://www.paypalobjects.com/en_GB/SG/i/btn/btn_paynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZR892QL6RC46G) | ![Weixin](Screenshots/cn/weixin_pay/weinxin.png)
+[![paypal](https://www.paypalobjects.com/en_GB/SG/i/btn/btn_paynowCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZR892QL6RC46G) | ![Weixin](https://github.com/chg-hou/FloatingCpuControl/raw/master/Screenshots/cn/weixin_pay/weinxin.png)
