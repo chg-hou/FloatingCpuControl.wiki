@@ -18,8 +18,9 @@ Android app with floating window to control CPU.
 * [License](#license_cn)
 * [捐赠](#donation_cn)
 
-![Screenshot](Screenshots/3_small.png)
-![Screenshot](Screenshots/cn/5_small.png)
+
+![Screenshot](https://github.com/chg-hou/FloatingCpuControl/blob/master/Screenshots/3_small.png)
+![Screenshot](https://github.com/chg-hou/FloatingCpuControl/raw/master/Screenshots/cn/5_small.png)
 
 ***
 <a name="English"/>
@@ -60,7 +61,7 @@ Disable GPU dvfs
 ## How to use
 <a name="howtouse"/>
 
-![Screenshot](Screenshots/2_small.png)
+![Screenshot](https://github.com/chg-hou/FloatingCpuControl/raw/master/Screenshots/2_small.png)
 
 1. Use radio buttons to switch between *Auto* and  *Manual* modes.
 2. Use spinners to set the minimum numbers of online big and little  cores.
@@ -134,7 +135,7 @@ Paypal  | WeChat
 ## 如何使用
 <a name="howtouse_cn"/>
 
-![Screenshot](Screenshots/cn/2_cn_small.png)
+![Screenshot](https://github.com/chg-hou/FloatingCpuControl/raw/master/Screenshots/cn/2_cn_small.png)
 
 1. 点击单选按钮切换模式。
 2. 选择大、小核心数。
